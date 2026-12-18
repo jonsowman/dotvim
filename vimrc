@@ -32,7 +32,7 @@ set showcmd
 set noshowmode
 set colorcolumn=+1
 set textwidth=79
-colorscheme solarized
+colorscheme nord
 
 " --- Indentation ------------------------------------------------------
 set tabstop=4
@@ -88,13 +88,14 @@ endif
 
 " --- Plugin configuration ---------------------------------------------
 " Native packages live in ~/.config/vim/pack/plugins/start:
-" solarized, vim-airline (+ themes), ale, vim-commentary, vim-surround,
+" nord, vim-airline (+ themes), ale, vim-commentary, vim-surround,
 " undotree. No plugin manager needed.
 
-" vim-airline (replaces Powerline)
+" vim-airline (replaces Powerline). The nord plugin ships its own matching
+" airline theme at autoload/airline/themes/nord.vim.
 let g:airline_powerline_fonts = 0
 let g:airline_symbols_ascii = 1
-let g:airline_theme = 'solarized'
+let g:airline_theme = 'nord'
 let g:airline#extensions#tabline#enabled = 1
 let g:airline#extensions#ale#enabled = 1
 set laststatus=2

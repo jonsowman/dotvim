@@ -5,7 +5,7 @@ manager.
 
 ## Features
 
-- Solarized Dark colour scheme with true colour (`termguicolors`)
+- Nord colour scheme with true colour (`termguicolors`), matched to the Sway/Waybar palette
 - `vim-airline` statusline and buffer tabline (ASCII symbols, no patched font needed)
 - `ALE` async linting (configured to use `flake8` for Python)
 - `vim-commentary` (`gcc`) and `vim-surround` (`cs`, `ds`, `ys`)
@@ -44,7 +44,7 @@ Install the plugins as native Vim packages:
 mkdir -p ~/.config/vim/pack/plugins/start
 cd ~/.config/vim/pack/plugins/start
 
-git clone https://github.com/altercation/vim-colors-solarized.git solarized
+git clone https://github.com/nordtheme/vim.git nord
 git clone https://github.com/vim-airline/vim-airline.git
 git clone https://github.com/vim-airline/vim-airline-themes.git
 git clone https://github.com/dense-analysis/ale.git
